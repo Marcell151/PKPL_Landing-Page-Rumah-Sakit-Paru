@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RS Khusus Paru - Harmoni Napas</title>
+    <meta name="description" content="Pusat layanan pernapasan terkemuka dengan teknologi modern dan pelayanan penuh kasih.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20c-1 0-2-1-2-2V8l-3-3v10c0 2 2 3 4 3z"/><path d="M13 20c1 0 2-1 2-2V8l3-3v10c0 2-2 3-4 3z"/><path d="M12 2v6"/></svg>
+                </span>
+                Harmoni Napas
+            </a>
+            <nav class="nav-menu">
+                <a href="#fasilitas" class="nav-link">Fasilitas</a>
+                <a href="#dokter" class="nav-link">Tim Dokter</a>
+                <a href="#alur" class="nav-link">Alur Pelayanan</a>
+                <a href="#edukasi" class="nav-link">Edukasi</a>
+                <a href="#kontak" class="nav-link btn-outline">Hubungi Kami</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider" id="beranda">
+        <!-- Slider Images -->
+        <div class="slides">
+            <div class="slide active" style="background-image: url('assets/img/slide1.png');"></div>
+            <div class="slide" style="background-image: url('assets/img/slide2.png');"></div>
+            <div class="slide" style="background-image: url('assets/img/slide3.png');"></div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next-btn" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+
+        <!-- Hero Content Overlay -->
+        <div class="container hero-overlay-container">
+            <div class="hero-content-box">
+                <span class="badge">Pusat Pemulihan Terpadu</span>
+                <h1>Napas Lebih Lega di Usia Emas Anda</h1>
+                <p>Kesehatan paru-paru adalah kunci kualitas hidup. Kami hadir dengan teknologi modern dan dokter yang sabar untuk memastikan kenyamanan Anda setiap saat.</p>
+                <div class="action-group">
+                    <a href="#kontak" class="btn btn-primary">Mulai Konsultasi</a>
+                    <div class="contact-info">
+                        <small>Pusat Panggilan Darurat</small>
+                        <strong>1500-888</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Banner (Nilai Tambah) -->
+    <section class="info-banner">
+        <div class="container info-grid">
+            <div class="info-item">
+                <div class="icon-box">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                    <h3>Tanpa Antre Lama</h3>
+                    <p>Sistem pendaftaran prioritas yang mengutamakan kenyamanan waktu tunggu.</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon-box">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                </div>
+                <div>
+                    <h3>Diagnostik Presisi</h3>
+                    <p>CT Scan dosis rendah untuk hasil akurat dan sangat aman bagi pasien.</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon-box">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <div>
+                    <h3>Standar Steril Tinggi</h3>
+                    <p>Area perawatan dengan sistem penyaringan sirkulasi udara HEPA.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section class="services section-padding" id="fasilitas">
+        <div class="container">
+            <div class="section-title">
+                <h2>Fasilitas & Layanan Unggulan</h2>
+                <p>Pendekatan medis yang komprehensif, ditangani langsung oleh para ahli berpengalaman.</p>
+            </div>
+            <div class="cards-wrapper">
+                <div class="service-card">
+                    <div class="icon-box-large">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3>Klinik Asma & PPOK</h3>
+                    <p>Penanganan komprehensif untuk penyakit paru obstruktif kronik, sesak napas akut, dan pemulihan rutin.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box-large">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
+                    </div>
+                    <h3>Medical Check-Up Paru</h3>
+                    <p>Pemeriksaan kapasitas pernapasan yang cepat, akurat, dan dijelaskan secara sederhana oleh dokter.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box-large">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <h3>Ruang Rawat Eksklusif</h3>
+                    <p>Ruang inap yang sangat tenang dengan sirkulasi oksigen sentral dan dipan bersensor anti-jatuh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alur Pelayanan (Baru) -->
+    <section class="journey bg-light section-padding" id="alur">
+        <div class="container">
+            <div class="section-title">
+                <h2>Alur Pelayanan Mudah & Cepat</h2>
+                <p>Kami memastikan langkah Anda berobat di sini bebas dari kebingungan dan antrean yang menyita tenaga.</p>
+            </div>
+            <div class="journey-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Pendaftaran Praktis</h3>
+                    <p>Daftar via telepon atau WhatsApp. Anda akan langsung mendapat estimasi jam kedatangan sehingga tidak perlu menunggu lama di ruang tunggu.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Pemeriksaan Awal</h3>
+                    <p>Perawat kami yang ramah akan mengukur tekanan darah, detak jantung, dan saturasi oksigen Anda segera setelah tiba.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Konsultasi Dokter</h3>
+                    <p>Bertatap muka dengan dokter spesialis yang akan mendengarkan keluhan dengan saksama tanpa terburu-buru.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Pengambilan Obat</h3>
+                    <p>Obat diantar langsung ke tempat duduk Anda oleh apoteker beserta panduan cara minum yang dicetak besar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tim Dokter (Baru) -->
+    <section class="doctors section-padding" id="dokter">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tim Dokter Spesialis Kami</h2>
+                <p>Ahli pernapasan yang tidak hanya cerdas, namun memiliki empati dan kesabaran tinggi melayani setiap pasien.</p>
+            </div>
+            <div class="doctor-grid">
+                <div class="doctor-card">
+                    <div class="doc-img placeholder-img">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Arya Dirgantara, Sp.P(K)</h3>
+                        <p class="doc-spec">Konsultan Paru Senior</p>
+                        <p class="doc-exp">Pengalaman: 25 Tahun</p>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doc-img placeholder-img">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Kirana Larasati, Sp.P</h3>
+                        <p class="doc-spec">Spesialis Asma & PPOK</p>
+                        <p class="doc-exp">Pengalaman: 18 Tahun</p>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doc-img placeholder-img">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Banyu Bening, Sp.P</h3>
+                        <p class="doc-spec">Spesialis Rehabilitasi Paru</p>
+                        <p class="doc-exp">Pengalaman: 15 Tahun</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Edukasi / Artikel -->
+    <section class="education bg-light section-padding" id="edukasi">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pusat Edukasi Paru-paru</h2>
+                <p>Informasi yang mudah dipahami tentang pentingnya menjaga sistem pernapasan Anda.</p>
+            </div>
+            <div class="edu-grid">
+                <article class="edu-card">
+                    <h3>Membedakan Batuk Biasa dan PPOK</h3>
+                    <p>Banyak yang mengira batuk berdahak biasa adalah hal normal di pagi hari. Kapan Anda harus mulai waspada? Temukan jawabannya di sini.</p>
+                    <a href="#" class="btn-link">Baca Selengkapnya &rarr;</a>
+                </article>
+                <article class="edu-card">
+                    <h3>Latihan Napas Pagi di Rumah</h3>
+                    <p>Duduk di kursi, angkat tangan, dan tarik napas dalam. Panduan langkah demi langkah bergambar untuk memperkuat otot paru-paru Anda setiap hari.</p>
+                    <a href="#" class="btn-link">Baca Selengkapnya &rarr;</a>
+                </article>
+                <article class="edu-card">
+                    <h3>Makanan Ramah Paru-paru</h3>
+                    <p>Kurangi makanan yang memicu produksi lendir berlebih. Berikut adalah daftar buah dan sayuran yang membantu membersihkan saluran pernapasan Anda.</p>
+                    <a href="#" class="btn-link">Baca Selengkapnya &rarr;</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section class="testimonials section-padding" id="testimoni">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pengalaman Pasien Kami</h2>
+                <p>Mendengar langsung dari mereka yang telah bernapas lebih lega.</p>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card">
+                    <div class="testi-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1.5.5 1.5 1.717V15c0 1.11-.902 2-2 2H3v4zm14 0c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1.5.5 1.5 1.717V15c0 1.11-.902 2-2 2h-.5v4z"/></svg>
+                    </div>
+                    <p class="quote-text">"Dulu naik tangga rumah sendiri rasanya seperti mendaki gunung. Setelah terapi rutin di sini, dokter menjelaskannya pelan-pelan tanpa membuat saya takut. Sekarang saya bisa jalan pagi bersama keluarga."</p>
+                    <div class="testi-author">
+                        <strong>Bapak Suryo Baskoro, 68 Tahun</strong>
+                        <span>Pensiunan Pegawai Negeri</span>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="testi-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1.5.5 1.5 1.717V15c0 1.11-.902 2-2 2H3v4zm14 0c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1.5.5 1.5 1.717V15c0 1.11-.902 2-2 2h-.5v4z"/></svg>
+                    </div>
+                    <p class="quote-text">"Sistem antreannya sangat bersahabat untuk yang kakinya sudah sering sakit. Saya langsung dipersilakan duduk, dan dokternya sangat sabar mendengarkan keluhan batuk berdahak saya yang menahun."</p>
+                    <div class="testi-author">
+                        <strong>Ibu Ningsih Wulandari, 62 Tahun</strong>
+                        <span>Ibu Rumah Tangga</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (Baru) -->
+    <section class="faq section-padding bg-light" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pertanyaan yang Sering Diajukan</h2>
+                <p>Panduan singkat untuk kenyamanan kunjungan Anda.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Apakah melayani pasien BPJS?</h3>
+                    <p>Ya, kami menerima pasien rujukan BPJS Kesehatan dengan sistem pendaftaran khusus yang dipermudah untuk kelompok prioritas.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Apakah harus membuat janji (reservasi) terlebih dahulu?</h3>
+                    <p>Sangat disarankan untuk menelepon terlebih dahulu, agar kami dapat mengatur jadwal kedatangan Anda dan Anda tidak perlu menunggu lama di rumah sakit.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Bagaimana jika terjadi keadaan sesak napas darurat di malam hari?</h3>
+                    <p>IGD Pernapasan kami buka 24 jam penuh. Segera hubungi Call Center Darurat kami di 1500-888 agar tim medis dapat bersiap menyambut kedatangan Anda.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Apakah alat rontgen (CT Scan) di sini aman?</h3>
+                    <p>Sangat aman. Kami menggunakan mesin CT Scan modern dengan teknologi dosis radiasi rendah (Low-Dose CT) yang didesain khusus agar sangat aman bagi pasien berulang kali.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="kontak">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo footer-logo">
+                    <span class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20c-1 0-2-1-2-2V8l-3-3v10c0 2 2 3 4 3z"/><path d="M13 20c1 0 2-1 2-2V8l3-3v10c0 2-2 3-4 3z"/><path d="M12 2v6"/></svg>
+                    </span>
+                    Harmoni Napas
+                </div>
+                <p class="footer-desc">Pusat medis khusus penyakit pernapasan yang mengutamakan keamanan, ketenangan, dan kemudahan bagi setiap pasien kami.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Akses Cepat</h4>
+                <ul class="footer-links">
+                    <li><a href="#beranda">Halaman Utama</a></li>
+                    <li><a href="#fasilitas">Layanan Medis</a></li>
+                    <li><a href="#dokter">Tim Dokter</a></li>
+                    <li><a href="#edukasi">Artikel Edukasi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Informasi Kontak</h4>
+                <ul class="footer-contact">
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Jl. Simfoni Udara Bersih No. 99, Kota Fiktif
+                    </li>
+                    <li>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        1500 - 888 (24 Jam)
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Rumah Sakit Khusus Paru - Harmoni Napas. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
